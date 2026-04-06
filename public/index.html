@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Restaurant Finder</h1>
+        <p class="subtitle">
+          Search any city to discover top-rated restaurants nearby
+        </p>
+      </header>
+
+      <form id="search-form">
+        <div class="search-bar">
+          <input
+            type="text"
+            id="city-input"
+            placeholder="Enter a city (e.g., San Francisco)"
+            autocomplete="off"
+            required
+          />
+          <button type="submit" id="search-btn">Search</button>
+        </div>
+      </form>
+
+      <div id="status" class="status" hidden></div>
+
+      <div id="results" class="results"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
