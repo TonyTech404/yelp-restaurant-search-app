@@ -1,0 +1,21 @@
+{
+  "name": "yelp-restaurant-search-app",
+  "version": "1.0.0",
+  "description": "A simple web app that fetches restaurant data from the Yelp API for any given city.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["yelp", "restaurants", "search"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
