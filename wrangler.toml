@@ -1,0 +1,15 @@
+name = "yelp-restaurant-search"
+account_id = "004671d1382db8d358e35743ea54a031"
+main = "src/worker.js"
+compatibility_date = "2024-12-01"
+workers_dev = true
+
+routes = [
+  { pattern = "yelp-restaurant-search.buildwithanthony.com/*", zone_id = "2e3eeedce9903fd9bf34dbe18912e094" }
+]
+
+[assets]
+directory = "./public"
+
+[vars]
+# YELP_API_KEY is set via `wrangler secret put YELP_API_KEY`
